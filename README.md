@@ -30,12 +30,16 @@ aoc_2026/
 ├── day02/
 │   ├── solution.py
 │   └── input.txt
-└── day03/
-    ├── solution.py
-    └── input.txt
+├── day03/
+│    ├── solution.py
+│    └── input.txt
+├── day04/
+│    ├── solution.py
+│    └── input.txt
+...
 ```
 
-- `solution.py` — la solution du jour (partie 1, puis partie 2 une fois résolue)
+- `solution.py` — la solution du jour (les deux parties)
 - `input.txt` — l'entrée du puzzle, à placer dans le dossier du jour
 
 ## Lancer une solution
@@ -55,3 +59,4 @@ python3 solution.py
 | 1    | ✅       | ✅       |
 | 2    | ✅       | ✅       |
 | 3    | ✅       | ✅       |
+| 4    | ✅       | ✅       |
