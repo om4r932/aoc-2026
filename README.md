@@ -48,7 +48,7 @@ Les scripts lisent `input.txt` par rapport à leur propre dossier, donc il
 faut se placer dans le dossier du jour :
 
 ```bash
-cd day01
+cd day..
 python3 solution.py
 ```
 
@@ -60,3 +60,4 @@ python3 solution.py
 | 2    | ✅       | ✅       |
 | 3    | ✅       | ✅       |
 | 4    | ✅       | ✅       |
+| 5    | ✅       | ✅       |
